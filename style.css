@@ -1,46 +1,67 @@
-
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 body {
+    background: linear-gradient(135deg, #5f79ff, #6a11cb);
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-    margin: 0;
-    background: white;
-    font-family: Arial, sans-serif;
+    overflow: hidden;
 }
-
-.profile-card {
-    background: white;
-    padding: 25px;
-    border: 1px solid black;
-    border-radius: 12px;
-    width: 10px;
+.profile-card{
+    background-color: aliceblue;
+    width: 400px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: gray;
+    text-align: center;
+}
+.profile-image{
+    width: 100px;
+    border: 2px solid blue;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+h2{
+    font-weight: bold;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 20px;
+    color: black;
+    line-height: 1.5;
+    max-width: 300px;
+    margin: 0 auto 25px;
     text-align: center;
 
 }
-
-.info{
-    color: black;
+.line{
+    width: 80%;
+    height: 1px;
+    background: #ddd;
+    margin: 20px 30px;
 }
-
-.name {
-    margin: 15px 0 5px;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.bio {
-    color: blue;
-    font-size: 14px;
-}
-
-.social-links {
-    margin-top: 20px;
+.media-links{
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
 }
-
-.social-links a:hover {
-    text-decoration: underline;
+.btn{
+    padding: 10px 15px;
+    border: 1px solid blue;
+    border-radius: 5px;
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+    transition: 1s;
+    margin: 0 5px;
 }
-
+.btn:hover{
+    background-color: aqua;
+    color: white;
+}
